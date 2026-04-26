@@ -1,0 +1,13 @@
+如果你不会配置 Android Studio，可以用 GitHub 免费云端打包：
+
+1. 打开 https://github.com/new 创建一个仓库，名字随便，比如 WorkShiftCountdown。
+2. 把本文件夹里的所有文件上传到仓库。
+3. 上传完成后，点仓库上方的 Actions。
+4. 左边点 Build Android APK。
+5. 右边点 Run workflow。
+6. 等几分钟，成功后点进入最新一次运行记录。
+7. 页面底部 Artifacts 里下载“上班倒计时-平板横屏版-APK”。
+8. 解压下载的 artifact，里面就是 app-debug.apk。
+9. 把 app-debug.apk 发到平板安装。
+
+安装时如果平板提示“禁止安装未知应用”，请在设置里允许你的浏览器/文件管理器安装未知应用。
